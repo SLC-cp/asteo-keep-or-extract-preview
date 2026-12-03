@@ -297,32 +297,88 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 </div>
 </article>
 </div>
-<!-- ===== 院長の文章（kobe-asteo.com/end/method.html「第3のバリア」本文を原文のまま掲載） ===== -->
-<div id="rct-message" style="max-width: 900px; margin: 72px auto 0; background: #ffffff; border-top: 3px solid #1f4e8c; padding: 48px 64px 56px">
-<p class="gr" style="text-align: center; font-size: 15px; letter-spacing: .16em; color: #1f63b3; line-height: 1.4">DIRECTOR'S MESSAGE</p>
-<h3 class="mc" style="text-align: center; font-size: 26px; font-weight: 500; letter-spacing: .08em; line-height: 1.7; color: #071b3a; margin-top: 6px; word-break: auto-phrase">根の治療をしたのに、<span style="color: #1f63b3">なぜ再発する</span>のか</h3>
-<p class="mc" style="text-align: center; font-size: 14px; letter-spacing: .14em; color: #55637a; margin-top: 8px">― 院長より ―</p>
-<div style="margin-top: 32px; font-size: 15px; line-height: 2.05; color: #2c3e57">
+</div>
+<!-- ===== 院長の文章（kobe-asteo.com/end/method.html「第3のバリア」本文を原文のまま掲載。全幅ブロック） ===== -->
+<style>
+.rm{background:#071b3a;color:#ffffff;font-weight:500}
+.rm .rm-in{max-width:1160px;margin:0 auto;padding:0 var(--side)}
+.rm .rm-head{padding:var(--pad) 0 0;text-align:center}
+.rm .rm-eyebrow{font-size:var(--eyebrow);letter-spacing:.2em;color:#a9cdf3;line-height:1.4}
+.rm .rm-ttl{font-size:var(--ttl);font-weight:700;letter-spacing:.06em;line-height:1.55;color:#ffffff;margin-top:10px}
+.rm .rm-ttl span{color:#f2d27a}
+.rm .rm-by{font-size:15px;font-weight:600;letter-spacing:.16em;color:#c3ccd8;margin-top:14px}
+.rm .rm-intro{max-width:900px;margin:var(--gap-l) auto 0;font-size:var(--body);line-height:2;color:#eef1f5;text-align:left}
+.rm .rm-intro p+p{margin-top:var(--gap-p)}
+.rm .rm-lead{margin-top:var(--gap-l);padding:var(--gap-l) 0 calc(var(--gap-l) + 6px);border-top:1px solid rgba(255,255,255,.28);text-align:center;font-size:var(--lead);font-weight:700;letter-spacing:.06em;line-height:1.6;color:#ffffff;position:relative}
+.rm .rm-lead span{color:#f2d27a}
+.rm .rm-lead::after{content:"";position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);border-left:22px solid transparent;border-right:22px solid transparent;border-top:20px solid #071b3a;margin-bottom:-19px;z-index:1}
+.rm .rm-fig{background:#ffffff;margin:0;padding:calc(var(--gap-l) + 12px) var(--side) var(--gap-l);text-align:center}
+.rm .rm-fig img{width:100%;max-width:var(--img);height:auto;display:inline-block}
+.rm .rm-cols{display:grid;grid-template-columns:var(--cols);background:#ffffff}
+.rm .rm-col{padding:var(--col-pad);color:#1b2a3d}
+.rm .rm-col--cause{background:#eceff3;border-top:8px solid #3d4b60;padding-left:var(--edge-l);padding-right:var(--col-in)}
+.rm .rm-col--asteo{background:#e3eefb;border-top:8px solid #1f63b3;padding-right:var(--edge-r);padding-left:var(--col-in)}
+.rm .rm-tag{display:inline-block;color:#ffffff;font-size:15px;font-weight:700;letter-spacing:.12em;line-height:1.6;padding:5px 18px}
+.rm .rm-col--cause .rm-tag{background:#3d4b60}
+.rm .rm-col--asteo .rm-tag{background:#1f63b3}
+.rm .rm-key{font-size:var(--key);font-weight:700;letter-spacing:.04em;line-height:1.6;color:#071b3a;margin-top:16px;padding-bottom:16px;border-bottom:2px solid currentColor}
+.rm .rm-col--asteo .rm-key{color:#1f4e8c}
+.rm .rm-txt{font-size:var(--body);line-height:2;color:#1b2a3d;margin-top:18px}
+.rm .rm-txt p+p{margin-top:var(--gap-p)}
+.rm strong{font-weight:700;color:#071b3a;background:linear-gradient(transparent 62%,#ffe58a 62%)}
+.rm .rm-close{background:#1f63b3;padding:var(--pad) 0;text-align:center}
+.rm .rm-close strong{background:none;color:#ffffff}
+.rm .rm-close-main{max-width:940px;margin:0 auto;font-size:var(--close);font-weight:700;letter-spacing:.04em;line-height:1.8;color:#ffffff}
+.rm .rm-close-sub{max-width:940px;margin:20px auto 0;font-size:var(--close-sub);font-weight:700;line-height:1.8;color:#ffffff;padding-top:20px;border-top:1px solid rgba(255,255,255,.4)}
+.rm--pc{--side:24px;--pad:80px;--eyebrow:17px;--ttl:42px;--body:17px;--lead:32px;--key:25px;--close:25px;--close-sub:19px;--gap-l:44px;--gap-p:14px;--img:980px;--cols:1fr 1fr;--col-pad:56px 0 64px;--col-in:48px;--edge-l:max(24px, calc((100vw - 1160px) / 2));--edge-r:max(24px, calc((100vw - 1160px) / 2))}
+.rm--tb{--side:40px;--pad:64px;--eyebrow:15px;--ttl:32px;--body:17px;--lead:26px;--key:23px;--close:22px;--close-sub:18px;--gap-l:36px;--gap-p:12px;--img:100%;--cols:1fr;--col-pad:44px 0 48px;--col-in:40px;--edge-l:40px;--edge-r:40px}
+.rm--sp{--side:20px;--pad:52px;--eyebrow:13px;--ttl:26px;--body:16px;--lead:21px;--key:20px;--close:19px;--close-sub:17px;--gap-l:30px;--gap-p:12px;--img:320px;--cols:1fr;--col-pad:36px 0 40px;--col-in:20px;--edge-l:20px;--edge-r:20px}
+.rm--tb p,.rm--sp p,.rm--tb h3,.rm--sp h3{word-break:auto-phrase}
+</style>
+<div id="rct-message" class="rm rm--pc" style="margin-top: 72px">
+<div class="rm-in">
+<div class="rm-head">
+<p class="gr rm-eyebrow">DIRECTOR'S MESSAGE</p>
+<h3 class="mc rm-ttl">根の治療をしたのに、<span>なぜ再発する</span>のか</h3>
+<p class="mc rm-by">― 院長より ―</p>
+</div>
+<div class="rm-intro">
 <p>残念ながら神経への悪性細菌の感染が成立してしまい、神経が腐敗してしまった場合、根の内の神経をすべて取り除く治療をする必要があります。この時、歯の根の中にも悪性細菌が感染しているため、しっかり歯の中を拡大し、洗浄することが大切になります。</p>
-<p style="margin-top: 14px">しかし、日本人の根は非常に細く、器具が入りづらかったり、目視では正確に確認することが困難な場合が多くあります。</p>
-<p style="margin-top: 14px">そのため、当院では歯科用マイクロスコープを用いた精度の高い根の洗浄・拡大を行っています。</p>
-<p class="mc" style="margin-top: 36px; padding: 18px 12px; border-top: 1px solid #c3ccd8; border-bottom: 1px solid #c3ccd8; text-align: center; font-size: 21px; letter-spacing: .06em; line-height: 1.7; color: #071b3a; word-break: auto-phrase">そして、ここからが<span style="color: #1f63b3">一番大切な治療</span>になります。</p>
-<p style="margin-top: 36px"><span style="display: inline-block; background: #3d4b60; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: .1em; line-height: 1.6; padding: 4px 14px">再発の原因</span></p>
-<p style="margin-top: 14px">根の中をきれいに洗浄、拡大したら、根の中に”つめもの”を入れていきます。この時に多くの場合は“ガッタパーチカ”といわれる「ゴム」をつめていきます。</p>
-<p style="margin-top: 14px">ただ、日本人の細い根の中に棒状のゴムを細菌レベルで根の中すべてに隙間なくつめるのは非常に困難です。ここで根の先までしっかりゴムがつまっていないと細菌が活動する空間が残ってしまいます。少しずつその空間の細菌が増殖して根の先からもれ出して、根の先に病巣を再度作ってしまうのです。</p>
-<p style="margin-top: 14px">この事から、根の治療をしたにもかかわらず、根の先に感染した病巣が再発する根先性歯周病がおこってしまいます。</p>
-<p style="margin-top: 36px"><span style="display: inline-block; background: #1f63b3; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: .1em; line-height: 1.6; padding: 4px 14px">当院の方法</span></p>
-<p style="margin-top: 14px">そこで、当院では「ゴム」ではなく、<strong style="font-weight: 700; color: #1f4e8c">抗菌力のある歯科用の特殊なセメント</strong>を直接根の中に注入していく治療法を行っています。</p>
-<figure style="margin: 28px 0 24px !important; text-align: center"><img src="../img/rct-cement-pc.png" alt="抗菌性歯内療法：神経を取った根にゴムを詰めた場合は空間が残り病巣が再発することがあり、抗菌歯科用セメントは根の先まで詰められることを示した図" style="width: 100%; max-width: 720px; height: auto; display: inline-block"></figure>
-<p>セメントなので練った直後は<strong style="font-weight: 700; color: #1f4e8c">活動性のある状態</strong>ですので、<strong style="font-weight: 700; color: #1f4e8c">根の先まで隙間なくキレイにつめることができます。</strong>また、<strong style="font-weight: 700; color: #1f4e8c">抗菌力が長時間持続する</strong>ので根の中に残っている<strong style="font-weight: 700; color: #1f4e8c">悪性細菌を徹底的に無くすことができます。</strong></p>
-<p style="margin-top: 14px">つまり、抗菌性のセメントによって隙間もなければ、セメント自体の抗菌力により菌を不活化するので、<strong style="font-weight: 700; color: #1f4e8c">根の先の細菌の活動は不可能</strong>になります。</p>
-<p style="margin-top: 14px">よって、根の先の病巣も治療していくのです。</p>
-<div style="margin-top: 36px; background: #eef1f5; border-left: 3px solid #1f63b3; padding: 22px 28px">
-<p>当院では、<strong style="font-weight: 700; color: #1f4e8c">他の歯科医院で根の治療がうまくいかず、抜歯しなければならないといわれた歯や、なかなか治癒しなかった根の治療を多数救っています。</strong></p>
-<p style="margin-top: 14px">歯を抜いてしまう前に一度、当院にご相談していただくことをおすすめします。</p>
+<p>しかし、日本人の根は非常に細く、器具が入りづらかったり、目視では正確に確認することが困難な場合が多くあります。</p>
+<p>そのため、当院では歯科用マイクロスコープを用いた精度の高い根の洗浄・拡大を行っています。</p>
+</div>
+<p class="mc rm-lead">そして、ここからが<span>一番大切な治療</span>になります。</p>
+</div>
+<figure class="rm-fig"><img src="../img/rct-cement-pc.png" alt="抗菌性歯内療法：神経を取った根にゴムを詰めた場合は空間が残り病巣が再発することがあり、抗菌歯科用セメントは根の先まで詰められることを示した図"></figure>
+<div class="rm-cols">
+<div class="rm-col rm-col--cause">
+<p><span class="rm-tag">再発の原因</span></p>
+<p class="mc rm-key">ゴムがつまりきらないと、<br>細菌が活動する空間が残る</p>
+<div class="rm-txt">
+<p>根の中をきれいに洗浄、拡大したら、根の中に”つめもの”を入れていきます。この時に多くの場合は“ガッタパーチカ”といわれる「ゴム」をつめていきます。</p>
+<p>ただ、日本人の細い根の中に棒状のゴムを細菌レベルで根の中すべてに隙間なくつめるのは非常に困難です。ここで根の先までしっかりゴムがつまっていないと細菌が活動する空間が残ってしまいます。少しずつその空間の細菌が増殖して根の先からもれ出して、根の先に病巣を再度作ってしまうのです。</p>
+<p>この事から、根の治療をしたにもかかわらず、根の先に感染した病巣が再発する根先性歯周病がおこってしまいます。</p>
+</div>
+</div>
+<div class="rm-col rm-col--asteo">
+<p><span class="rm-tag">当院の方法</span></p>
+<p class="mc rm-key">抗菌力のあるセメントを、<br>根の先まで隙間なくつめる</p>
+<div class="rm-txt">
+<p>そこで、当院では「ゴム」ではなく、<strong>抗菌力のある歯科用の特殊なセメント</strong>を直接根の中に注入していく治療法を行っています。</p>
+<p>セメントなので練った直後は<strong>活動性のある状態</strong>ですので、<strong>根の先まで隙間なくキレイにつめることができます。</strong>また、<strong>抗菌力が長時間持続する</strong>ので根の中に残っている<strong>悪性細菌を徹底的に無くすことができます。</strong></p>
+<p>つまり、抗菌性のセメントによって隙間もなければ、セメント自体の抗菌力により菌を不活化するので、<strong>根の先の細菌の活動は不可能</strong>になります。</p>
+<p>よって、根の先の病巣も治療していくのです。</p>
 </div>
 </div>
 </div>
+<div class="rm-close">
+<div class="rm-in">
+<p class="mc rm-close-main">当院では、<strong>他の歯科医院で根の治療がうまくいかず、抜歯しなければならないといわれた歯や、なかなか治癒しなかった根の治療を多数救っています。</strong></p>
+<p class="rm-close-sub">歯を抜いてしまう前に一度、当院にご相談していただくことをおすすめします。</p>
+</div>
+</div>
+</div>
+<div class="in">
 <p style="text-align: right; margin-top: 18px"><a href="#" class="gr" style="font-style: italic; font-size: 16px; color: #1b2a3d">View More »</a></p>
 </div>
 </section>
