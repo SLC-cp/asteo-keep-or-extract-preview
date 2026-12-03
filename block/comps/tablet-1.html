@@ -290,9 +290,21 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 .rm--tb .rm-deco--b{width:46%;margin:4px 0 -28px auto}
 .rm--sp .rm-deco--b{width:66%;margin:4px 0 -20px auto}
 .rm--tb .rm-head,.rm--sp .rm-head{padding-top:20px}
-.rm .rm-chart{display:block;width:100%;height:auto;margin:0 auto;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
-.rm .rm-chart--wide{max-width:1200px}
-.rm .rm-chart--tall{max-width:540px}
+.rm .rm-chart{display:block;width:100%;height:auto;margin:auto auto 0;overflow:visible;font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+.rm .rm-cards{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;max-width:1220px;text-align:center}
+.rm .rm-card{position:relative;display:flex;flex-direction:column;background:#ffffff;border:1px solid #cfdcec;border-top:5px solid #8a9bb4;padding:18px 16px 14px}
+.rm .rm-card--3{border-top-color:#3d4b60}
+.rm .rm-card--4{border-color:#1f63b3;box-shadow:0 0 0 1px #1f63b3;border-top-color:#1f63b3}
+.rm .rm-step{display:flex;justify-content:center;align-items:center;gap:8px;font-size:13px;letter-spacing:.1em;line-height:1.6;color:#55637a}
+.rm .rm-step b{font-weight:700}
+.rm .rm-step em{font-style:normal;font-weight:700;color:#ffffff;background:#3d4b60;padding:1px 10px}
+.rm .rm-card--4 .rm-step em{background:#1f63b3}
+.rm .rm-card-ttl{font-size:18px;font-weight:700;line-height:1.6;color:#071b3a;margin:8px 0 12px;word-break:auto-phrase;text-wrap:balance}
+.rm .rm-card--4 .rm-card-ttl{color:#1f4e8c}
+.rm .rm-card--1::after,.rm .rm-card--2::after{content:"";position:absolute;left:calc(100% + 8px);top:50%;transform:translateY(-50%);border-top:11px solid transparent;border-bottom:11px solid transparent;border-left:14px solid #f6597b}
+.rm--tb .rm-cards{grid-template-columns:1fr 1fr;max-width:688px}
+.rm--tb .rm-card--2::after,.rm--sp .rm-card--1::after,.rm--sp .rm-card--2::after{left:50%;top:calc(100% + 7px);transform:translateX(-50%);border:0;border-left:11px solid transparent;border-right:11px solid transparent;border-top:14px solid #f6597b}
+.rm--sp .rm-cards{grid-template-columns:1fr;max-width:360px}
 .rm--sp .rm-fig{padding-left:12px;padding-right:12px}
 .rm--pc{--body:19px}.rm--tb{--body:18px}.rm--sp{--body:17px}
 .rm .rm-close{background:#ffffff;border-top:0;padding:var(--pad) 0}
@@ -321,35 +333,46 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 <p class="mc rm-lead">そして、ここからが<span>一番大切な治療</span>になります。</p>
 </div>
 <figure class="rm-fig">
-<svg class="rm-chart rm-chart--tall" viewBox="0 0 540 1272" role="img" aria-label="根管治療の図。神経に達する大きい虫歯で神経が腐敗し根の先に病巣ができた歯から神経を取る。根に薬（ゴム）を詰めた場合は空間が残り根先病巣が再発し、抗菌歯科用セメントの場合は根の先まで詰まる。" xmlns="http://www.w3.org/2000/svg">
-<image href="../img/rct-tooth-t1.png" x="225.0" y="60.0" width="297.0" height="296.0"/>
-<image href="../img/rct-tooth-t2.png" x="121.0" y="480.0" width="297.0" height="246.0"/>
-<image href="../img/rct-tooth-t3.png" x="12.0" y="880.0" width="245.0" height="276.0"/>
-<image href="../img/rct-tooth-t4.png" x="270.0" y="947.0" width="270.0" height="209.3"/>
-<polyline points="369,44 369,126" fill="none" stroke="#5a2d0c" stroke-width="1.6"/>
-<polyline points="369,44 422,143" fill="none" stroke="#5a2d0c" stroke-width="1.6"/>
-<text x="373" y="32" fill="#5a2d0c" font-size="23" font-weight="700" text-anchor="middle">神経に達する大きい虫歯</text>
-<text x="8" y="160" fill="#e8380d" font-size="23" font-weight="700" >腐敗してしまった</text>
-<text x="8" y="191" fill="#e8380d" font-size="23" font-weight="700" >神経(感染)</text>
-<polyline points="140,183 180,196 330,196" fill="none" stroke="#e8380d" stroke-width="1.6"/>
-<text x="8" y="292" fill="#e8380d" font-size="23" font-weight="700" >根の先にできた</text>
-<text x="8" y="323" fill="#e8380d" font-size="23" font-weight="700" >病巣(感染)</text>
-<polyline points="140,315 180,325 332,343" fill="none" stroke="#e8380d" stroke-width="1.6"/>
-<path d="M-17 -7H1V-15L19 0L1 15V7H-17Z" fill="#f6597b" transform="translate(373 386) rotate(90) scale(1.4)"/>
-<rect x="140" y="414" width="260" height="52" fill="#abc1dc"/>
-<text x="270" y="448" fill="#0b1650" font-size="23" font-weight="700" text-anchor="middle">神経を取った状態</text>
-<path d="M-17 -7H1V-15L19 0L1 15V7H-17Z" fill="#f6597b" transform="translate(135 764) rotate(115) scale(1.4)"/>
-<path d="M-17 -7H1V-15L19 0L1 15V7H-17Z" fill="#f6597b" transform="translate(405 764) rotate(65) scale(1.4)"/>
-<rect x="5" y="800" width="260" height="76" fill="#abc1dc"/>
-<text x="135" y="831" fill="#0b1650" font-size="23" font-weight="700" text-anchor="middle">根に薬を詰めた</text>
-<text x="135" y="863" fill="#0b1650" font-size="23" font-weight="700" text-anchor="middle">状態(ゴム)</text>
-<rect x="275" y="800" width="260" height="76" fill="#ffffdd"/>
-<text x="405" y="847" fill="#f0444c" font-size="23" font-weight="700" text-anchor="middle">抗菌歯科用セメント</text>
-<polyline points="95,1087 58,1097 16,1192" fill="none" stroke="#5a2d0c" stroke-width="1.6"/>
-<text x="8" y="1218" fill="#5a2d0c" font-size="23" font-weight="700" >空間が残っている</text>
-<polyline points="102,1142 170,1232" fill="none" stroke="#5a2d0c" stroke-width="1.6"/>
-<text x="120" y="1256" fill="#5a2d0c" font-size="23" font-weight="700" >根先病巣の再発</text>
+<ol class="rm-cards">
+<li class="rm-card rm-card--1">
+<p class="rm-step"><b>STEP 1</b></p>
+<p class="mc rm-card-ttl">神経に達する大きい虫歯</p>
+<svg class="rm-chart" viewBox="0 -80 360 470" role="img" aria-label="神経に達する大きい虫歯で神経が腐敗し、根の先に病巣ができた歯の図" xmlns="http://www.w3.org/2000/svg">
+<image href="../img/rct-tooth-t1.png" x="32.0" y="6.0" width="297.0" height="296.0"/>
+<polyline points="40,-12 40,132 137,142" fill="none" stroke="#e8380d" stroke-width="1.6"/>
+<text x="8" y="-50" fill="#e8380d" font-size="23" font-weight="700">腐敗してしまった</text>
+<text x="8" y="-22" fill="#e8380d" font-size="23" font-weight="700">神経(感染)</text>
+<polyline points="40,322 52,303 139,289" fill="none" stroke="#e8380d" stroke-width="1.6"/>
+<text x="8" y="347" fill="#e8380d" font-size="23" font-weight="700">根の先にできた</text>
+<text x="8" y="376" fill="#e8380d" font-size="23" font-weight="700">病巣(感染)</text>
 </svg>
+</li>
+<li class="rm-card rm-card--2">
+<p class="rm-step"><b>STEP 2</b></p>
+<p class="mc rm-card-ttl">神経を取った状態</p>
+<svg class="rm-chart" viewBox="0 -80 360 470" role="img" aria-label="神経を取った歯の図" xmlns="http://www.w3.org/2000/svg">
+<image href="../img/rct-tooth-t2.png" x="32.0" y="56.0" width="297.0" height="246.0"/>
+</svg>
+</li>
+<li class="rm-card rm-card--3">
+<p class="rm-step"><b>STEP 3</b><em>ゴムの場合</em></p>
+<p class="mc rm-card-ttl">根に薬を詰めた状態(ゴム)</p>
+<svg class="rm-chart" viewBox="0 -80 360 470" role="img" aria-label="根にゴムを詰めたが空間が残り、根の先に病巣が再発した歯の図" xmlns="http://www.w3.org/2000/svg">
+<image href="../img/rct-tooth-t3.png" x="36.1" y="-19.4" width="286.6" height="322.9"/>
+<polyline points="133,223 112,236 52,322" fill="none" stroke="#5a2d0c" stroke-width="1.6"/>
+<text x="8" y="347" fill="#5a2d0c" font-size="23" font-weight="700">空間が残っている</text>
+<polyline points="147,291 222,355" fill="none" stroke="#5a2d0c" stroke-width="1.6"/>
+<text x="180" y="380" fill="#5a2d0c" font-size="23" font-weight="700">根先病巣の再発</text>
+</svg>
+</li>
+<li class="rm-card rm-card--4">
+<p class="rm-step"><b>STEP 3</b><em>セメントの場合</em></p>
+<p class="mc rm-card-ttl">抗菌歯科用セメント</p>
+<svg class="rm-chart" viewBox="0 -80 360 470" role="img" aria-label="抗菌歯科用セメントが根の先まで詰まった歯の図" xmlns="http://www.w3.org/2000/svg">
+<image href="../img/rct-tooth-t4.png" x="-15.5" y="4.1" width="384.5" height="298.1"/>
+</svg>
+</li>
+</ol>
 </figure>
 <div class="rm-cols">
 <div class="rm-col rm-col--cause">
