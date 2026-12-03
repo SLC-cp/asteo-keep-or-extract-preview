@@ -297,18 +297,25 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 .rm .rm-close{background:#dcebfc;border-top:1px solid #c4d9f2}
 .rm .rm-close-main,.rm .rm-close-sub,.rm .rm-close strong{color:#071b3a}
 .rm .rm-close-sub{border-top-color:#a9c8ee}
-.rm .rm-trio{display:grid;gap:16px;margin:var(--gap-l) auto 0;align-items:center}
-.rm .rm-trio .rm-intro{margin:0}
-.rm .rm-side{margin:0;background:#ffffff;border:1px solid #c4d9f2;padding:14px 12px 10px;text-align:center}
-.rm .rm-side img{display:block;width:100%;height:230px;object-fit:contain}
-.rm .rm-side figcaption{font-size:14px;font-weight:700;color:#1f4e8c;line-height:1.5;margin-top:8px}
-.rm--pc .rm-trio{grid-template-columns:minmax(0,1fr) minmax(0,700px) minmax(0,1fr);gap:36px;max-width:1360px;padding:0 24px}
-.rm--tb .rm-trio,.rm--sp .rm-trio{grid-template-columns:1fr 1fr;padding:0 var(--side);gap:12px}
-.rm--tb .rm-trio .rm-intro,.rm--sp .rm-trio .rm-intro{grid-column:1/-1;order:-1;margin-bottom:12px}
-.rm--sp .rm-side{padding:10px 8px 8px}.rm--sp .rm-side img{height:150px}.rm--sp .rm-side figcaption{font-size:13px}
+.rm.rm{position:relative;overflow:hidden}
+.rm .rm-deco{display:block;height:auto;pointer-events:none}
+.rm .rm-trio{position:relative;margin:var(--gap-l) auto 0}
+.rm .rm-intro{margin:0 auto;position:relative;z-index:1}
+.rm--pc .rm-deco{position:absolute}
+.rm--pc .rm-deco--a{left:-30px;top:0;width:310px}
+.rm--pc .rm-deco--b{right:-6px;bottom:-70px;width:330px}
+.rm--pc .rm-intro{max-width:700px}
+.rm--pc .rm-in{position:relative;z-index:1}
+.rm--tb .rm-intro,.rm--sp .rm-intro{padding:0 var(--side)}
+.rm--tb .rm-deco--a{width:40%;margin:0 0 -8px -8px}
+.rm--sp .rm-deco--a{width:54%;margin:0 0 -4px -8px}
+.rm--tb .rm-deco--b{width:46%;margin:4px 0 -28px auto}
+.rm--sp .rm-deco--b{width:66%;margin:4px 0 -20px auto}
+.rm--tb .rm-head,.rm--sp .rm-head{padding-top:20px}
 .rm--pc{--body:19px}.rm--tb{--body:18px}.rm--sp{--body:17px}
 </style>
 <div id="rct-message" class="rm rm--pc" style="margin-top: 0">
+<img class="rm-deco rm-deco--a" src="../img/rct-3d-a.png" alt="根管治療で器具を使い歯の根の中を清掃しているイメージ図">
 <div class="rm-in">
 <div class="rm-head">
 <p class="gr rm-eyebrow">DIRECTOR'S MESSAGE</p>
@@ -317,13 +324,12 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 </div>
 </div>
 <div class="rm-trio">
-<figure class="rm-side rm-side--l"><img src="../img/rct-monitor.jpg" alt="マイクロスコープで拡大した歯の内部を写した写真"><figcaption>拡大した歯の内部</figcaption></figure>
 <div class="rm-intro">
 <p>残念ながら神経への悪性細菌の感染が成立してしまい、神経が腐敗してしまった場合、根の内の神経をすべて取り除く治療をする必要があります。この時、歯の根の中にも悪性細菌が感染しているため、しっかり歯の中を拡大し、洗浄することが大切になります。</p>
 <p>しかし、日本人の根は非常に細く、器具が入りづらかったり、目視では正確に確認することが困難な場合が多くあります。</p>
 <p>そのため、当院では歯科用マイクロスコープを用いた精度の高い根の洗浄・拡大を行っています。</p>
 </div>
-<figure class="rm-side rm-side--r"><img src="../img/rct-microscope.jpg" alt="歯科用マイクロスコープ"><figcaption>歯科用マイクロスコープ</figcaption></figure>
+<img class="rm-deco rm-deco--b" src="../img/rct-3d-b.png" alt="下あごの歯の根と神経の通り道を透かして示したイメージ図">
 </div>
 <div class="rm-in">
 <p class="mc rm-lead">そして、ここからが<span>一番大切な治療</span>になります。</p>
