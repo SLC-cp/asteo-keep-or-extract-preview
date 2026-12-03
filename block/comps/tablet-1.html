@@ -275,6 +275,15 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 .rm .rm-close{background:#dcebfc;border-top:1px solid #c4d9f2}
 .rm .rm-close-main,.rm .rm-close-sub,.rm .rm-close strong{color:#071b3a}
 .rm .rm-close-sub{border-top-color:#a9c8ee}
+.rm .rm-trio{display:grid;gap:16px;margin:var(--gap-l) auto 0;align-items:center}
+.rm .rm-trio .rm-intro{margin:0}
+.rm .rm-side{margin:0;background:#ffffff;border:1px solid #c4d9f2;padding:14px 12px 10px;text-align:center}
+.rm .rm-side img{display:block;width:100%;height:230px;object-fit:contain}
+.rm .rm-side figcaption{font-size:14px;font-weight:700;color:#1f4e8c;line-height:1.5;margin-top:8px}
+.rm--pc .rm-trio{grid-template-columns:minmax(0,1fr) minmax(0,700px) minmax(0,1fr);gap:36px;max-width:1360px;padding:0 24px}
+.rm--tb .rm-trio,.rm--sp .rm-trio{grid-template-columns:1fr 1fr;padding:0 var(--side);gap:12px}
+.rm--tb .rm-trio .rm-intro,.rm--sp .rm-trio .rm-intro{grid-column:1/-1;order:-1;margin-bottom:12px}
+.rm--sp .rm-side{padding:10px 8px 8px}.rm--sp .rm-side img{height:150px}.rm--sp .rm-side figcaption{font-size:13px}
 .rm--pc{--body:19px}.rm--tb{--body:18px}.rm--sp{--body:17px}
 </style>
 <div id="rct-message" class="rm rm--tb" style="margin-top: 0">
@@ -284,11 +293,17 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 <h3 class="mc rm-ttl">根の治療をしたのに、<span>なぜ再発する</span>のか</h3>
 <p class="mc rm-by">― 院長より ―</p>
 </div>
+</div>
+<div class="rm-trio">
+<figure class="rm-side rm-side--l"><img src="../img/rct-monitor.jpg" alt="マイクロスコープで拡大した歯の内部を写した写真"><figcaption>拡大した歯の内部</figcaption></figure>
 <div class="rm-intro">
 <p>残念ながら神経への悪性細菌の感染が成立してしまい、神経が腐敗してしまった場合、根の内の神経をすべて取り除く治療をする必要があります。この時、歯の根の中にも悪性細菌が感染しているため、しっかり歯の中を拡大し、洗浄することが大切になります。</p>
 <p>しかし、日本人の根は非常に細く、器具が入りづらかったり、目視では正確に確認することが困難な場合が多くあります。</p>
 <p>そのため、当院では歯科用マイクロスコープを用いた精度の高い根の洗浄・拡大を行っています。</p>
 </div>
+<figure class="rm-side rm-side--r"><img src="../img/rct-microscope.jpg" alt="歯科用マイクロスコープ"><figcaption>歯科用マイクロスコープ</figcaption></figure>
+</div>
+<div class="rm-in">
 <p class="mc rm-lead">そして、ここからが<span>一番大切な治療</span>になります。</p>
 </div>
 <figure class="rm-fig"><img src="../img/rct-cement-pc.png" alt="抗菌性歯内療法：神経を取った根にゴムを詰めた場合は空間が残り病巣が再発することがあり、抗菌歯科用セメントは根の先まで詰められることを示した図"></figure>
