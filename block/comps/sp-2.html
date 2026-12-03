@@ -114,6 +114,19 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 .rm--tb .rm-cards{grid-template-columns:1fr 1fr;max-width:688px}
 .rm--tb .rm-card--2::after,.rm--sp .rm-card--1::after,.rm--sp .rm-card--2::after{left:50%;top:calc(100% + 7px);transform:translateX(-50%);border:0;border-left:11px solid transparent;border-right:11px solid transparent;border-top:14px solid #f6597b}
 .rm--sp .rm-cards{grid-template-columns:1fr;max-width:360px}
+.rm--pc .rm-cards{grid-template-columns:1fr 1fr 2.1fr}
+.rm .rm-group{display:flex;flex-direction:column;background:#eef4fc;border:2px solid #1f4e8c;padding:0 12px 12px}
+.rm .rm-group-ttl{margin:0 -12px 12px;background:#1f4e8c;color:#ffffff;font-size:24px;font-weight:700;letter-spacing:.16em;line-height:1.5;padding:7px 12px 9px}
+.rm .rm-pair{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;flex:1}
+.rm .rm-pair .rm-card{border:1px solid #cfdcec;border-top:5px solid #3d4b60;box-shadow:none}
+.rm .rm-pair .rm-card--4{border-top-color:#1f63b3}
+.rm .rm-pair .rm-step{font-size:15px}
+.rm .rm-pair .rm-step em{padding:2px 14px}
+.rm .rm-pair .rm-card-ttl{color:#071b3a}
+.rm--tb .rm-group{grid-column:1/-1}
+.rm--sp .rm-group{padding:0 8px 8px}
+.rm--sp .rm-group-ttl{margin:0 -8px 8px}
+.rm--sp .rm-pair{grid-template-columns:1fr;gap:8px}
 .rm--sp .rm-fig{padding-left:12px;padding-right:12px}
 .rm--pc{--body:19px}.rm--tb{--body:18px}.rm--sp{--body:17px}
 .rm .rm-close{background:#ffffff;border-top:0;padding:var(--pad) 0}
@@ -163,8 +176,11 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 <image href="../img/rct-tooth-t2.png" x="32.0" y="56.0" width="297.0" height="246.0"/>
 </svg>
 </li>
+<li class="rm-group">
+<p class="rm-group-ttl">STEP 3</p>
+<ul class="rm-pair">
 <li class="rm-card rm-card--3">
-<p class="rm-step"><b>STEP 3</b><em>ゴムの場合</em></p>
+<p class="rm-step"><em>ゴムの場合</em></p>
 <p class="mc rm-card-ttl">根に薬を詰めた状態(ゴム)</p>
 <svg class="rm-chart" viewBox="0 -80 360 470" role="img" aria-label="根にゴムを詰めたが空間が残り、根の先に病巣が再発した歯の図" xmlns="http://www.w3.org/2000/svg">
 <image href="../img/rct-tooth-t3.png" x="36.1" y="-19.4" width="286.6" height="322.9"/>
@@ -175,11 +191,13 @@ a{color:#1f63b3}a:hover{color:#071b3a}
 </svg>
 </li>
 <li class="rm-card rm-card--4">
-<p class="rm-step"><b>STEP 3</b><em>セメントの場合</em></p>
+<p class="rm-step"><em>セメントの場合</em></p>
 <p class="mc rm-card-ttl">抗菌歯科用セメント</p>
 <svg class="rm-chart" viewBox="0 -30 360 340" role="img" aria-label="抗菌歯科用セメントが根の先まで詰まった歯の図" xmlns="http://www.w3.org/2000/svg">
 <image href="../img/rct-tooth-t4.png" x="-15.5" y="4.1" width="384.5" height="298.1"/>
 </svg>
+</li>
+</ul>
 </li>
 </ol>
 </figure>
